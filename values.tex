@@ -1,0 +1,25 @@
+# Assignments: lvalues and rvalues
+
+Now is a good time to introduce the concepts of **lvalues** and **rvalues**.
+
+Roughly speaking,
+* an **lvalue** is something that can be **assigned to** (and thus appear on the left-hand side of an assignment) or **assigned from** (and thus appear on the right-hand side of an assignment);
+* an **rvalue** is a value that can be **assigned from** (and thus appear on the right-hand side of an assignment) **but cannot be assigned to**. 
+
+In particular, temporary variables can be rvalues but not lvalues, as in the following code snippet:
+
+```
+int a = 42;
+int b = 54;
+int c;
+
+c = a + b;
+```
+
+Here `a + b` is an rvalue, while `a,b,c` are lvalues. It makes no sense to try to use the temporary `a + b` as an rvalue:
+
+```
+a + b = 6;  // Wut?
+```
+
+We will see **rvalue semantics** show up in a substantive way in C++ classes.

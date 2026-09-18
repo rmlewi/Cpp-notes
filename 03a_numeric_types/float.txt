@@ -1,0 +1,20 @@
+| integer representation | ??? | two's complement<sup>0</sup> | same as C |
+| addition, subtraction, multiplication | `+,-,*`    | same | same | 
+| regular division | `/` | same<sup>1</sup> | same as C<sup>1</sup> |
+| integer division | `//` | `/`<sup>2</sup> | same as C<sup>2</sup> |
+| remainder | `%` | same | same | same |
+| software integers | `int`   |    |
+| hardware integers |        | `char` | same as C | |
+|           |        | `unsigned char` | same as C | |
+|           |        | `signed char` | same as C | `byte` |
+|           |        | `short` or `short int` or `signed short int` | same as C | `short` |
+|           |        | `unsigned short` or `unsigned short int` | same as C | |
+|           |        | `int` or `signed int` | same as C | `int` |
+|           |        | `unsigned int` | same as C | |
+|           |        | `long` or `long int` or `signed long int` | same as C | `long` |
+|           |        | `unsigned long` or `unsigned long int` | same as C | |
+|           |        | `long long` or `signed long long` or `signed long long int` | same as C | |
+|           |        | `unsigned long long` or `unsigned long long int` | same as C | |
+| exact-width integers<sup>3</sup> |        | signed: `intN_t`, N = 8, 16, 32, 64 | same as C | `iN`, N = 8, 16, 32, 64 | |
+|           |        | unsigned: `uintN_t`, N = 8, 16, 32, 64  | same as C | `uiN`, N = 8, 16, 32, 64 |
+| bit-precise integers | | `_BitInt(n)`, `n` &ge; 1 | | | 

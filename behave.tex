@@ -1,0 +1,24 @@
+implementation-defined behavior
+behavior, for a well-formed program construct and correct data, that depends on the implementation and that each
+implementation documents
+- the exact size of fundamental types such as int and long
+- value of pow(0,0) (usually 1)
+
+locale-specific behavior
+behavior that depends on local conventions of nationality, culture, and language that each implementation
+documents
+- currency symbol
+- number separator
+- date/time
+
+undefined behavior
+behavior for which this document imposes no requirements
+- attempting to modify a string literal object is undefined
+- dereferencing a null pointer
+- value of initialized variable
+
+unspecified behavior
+behavior, for a well-formed program construct and correct data, that depends on the implementation
+- order of function evaluations in x = f() + g();
+- order of multiplications in x = 2 * 3 + 4 * 5
+- whether all string literals are distinct

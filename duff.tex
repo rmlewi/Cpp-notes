@@ -1,0 +1,9 @@
+## Duff's device 🤯🤯🤯🤯
+
+One of the wackiest bit of programming I've heard of is [Duff's device](https://en.wikipedia.org/wiki/Duff%27s_device) in which a `switch` statement and a `do` statement are interleaved.  A `do` loop begins inside the first case of a `switch` statement and contains all the other cases.  This means that it is possible to jump into the middle of the `do` loop and begin execution of the loop while also following the logic of the `switch` statement.
+
+cat -n src/duff.c
+
+Believe it or not, this is valid C:
+
+gcc -c src/duff.c
